@@ -1,0 +1,207 @@
+*{
+    text-decoration: none;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* 🌙 BACKGROUND UTAMA */
+body{
+    font-family:'open sans',sans-serif;
+    background:#0f172a; /* dark navy */
+    color:#e5e7eb;
+}
+
+/* WRAPPER */
+.wrapper{
+    width:1100px;
+    margin:auto;
+    position:relative;
+}
+
+/* LOGO */
+.logo a{
+    font-size:55px;
+    font-weight:800;
+    float:left;
+    font-family:courier;
+    color:#38bdf8;
+}
+
+/* MENU */
+.menu{
+    font-size:15px;
+    float:right;
+}
+
+/* NAVBAR DARK */
+nav{
+    width:100%;
+    margin:auto;
+    display:flex;
+    line-height:80px;
+    position:sticky;
+    top:0;
+    background:#020617; /* dark */
+    z-index:1;
+    border-bottom:1px solid #1e293b;
+}
+
+nav ul{
+    list-style-type:none;
+}
+
+nav ul li{
+    float:left;
+}
+
+nav ul li a{
+    font-weight:bold;
+    padding:0 16px;
+    color:#38bdf8;
+}
+
+nav ul li a:hover{
+    text-decoration:underline;
+}
+
+/* SECTION */
+section{
+    margin:auto;
+    display:flex;
+    margin-bottom:50px;
+}
+
+/* KOLOM */
+.kolom{
+    margin-top:30px;
+    margin-bottom:50px;
+    margin-left:50px;
+}
+
+.kolom .deskripsi{
+    font-size:20px;
+    font-weight:bold;
+    font-family:'comic sans ms';
+    color:#38bdf8;
+}
+
+.p1{
+    color:#cbd5e1;
+}
+
+/* JUDUL */
+h2{
+    font-family:'comic sans ms';
+    font-weight:800;
+    font-size:45px;
+    margin-bottom:20px;
+    color:#e2e8f0;
+    line-height:50px;
+}
+
+/* BUTTON SIGNUP */
+a.tombol1{
+    background:#0ea5e9;
+    border-radius:20px;
+    margin:20px;
+    margin-left:10px;
+    padding:15px 20px;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* BUTTON UMUM */
+a.tombol2{
+    display:inline-block;
+    font-size:16px;
+    background:#0ea5e9;
+    border-radius:10px;
+    margin-top:25px;
+    margin-bottom:15px;
+    padding:10px 18px;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ====== KOTAK SARAN DARK ====== */
+
+#input{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    margin-top:80px;
+}
+
+.kolom-saran{
+    width:45%;
+    background:#111827; /* dark card */
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    text-align:center;
+}
+
+.kolom-saran h2{
+    color:#38bdf8;
+}
+
+/* INPUT DARK */
+.kolom-saran input,
+.kolom-saran textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:8px;
+    border:1px solid #334155;
+    background:#020617;
+    color:#e5e7eb;
+}
+
+/* BUTTON KIRIM */
+.kolom-saran button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:#0ea5e9;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.kolom-saran button:hover{
+    background:#0284c7;
+}
+
+/* GAMBAR SARAN */
+.gambar-saran{
+    width:45%;
+    max-width:500px;
+}
+
+/* ====== KONTAK DARK ====== */
+
+#contact{
+    margin-top:80px;
+    justify-content:space-between;
+    padding:40px;
+    background:#020617;
+    gap:40px;
+    display:flex;
+}
+
+.kontak-container{
+    max-width:900px;
+    margin:auto;
+    text-align:left;
+}
+
+.kontak-info{
+    margin-bottom:30px;
+    line-height:1.8;
+    color:#cbd5e1;
+}
